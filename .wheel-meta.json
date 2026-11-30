@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1034,
+  "structure": "umbrella",
+  "slug": "solicitorsaustralia-156",
+  "project": "law-firms-australia-before-you-start-164eebe2b4c2f011176b477650",
+  "parent_t1_ref": "solicitorsaustralia-015",
+  "node_role": "buffer",
+  "money_target": "solicitorsaustralia.com.au",
+  "primary_kw": "law firms australia before you start",
+  "intended_url": "https://sitesau.github.io/solicitorsaustralia-156/",
+  "tier": "T2",
+  "writeback_nonce": "7f5b799f55f1e9a6",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/law-firms-australia-solicitorsaustralia-015/",
+      "anchor": "Law Firms Australia: A Practical Comparison Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
